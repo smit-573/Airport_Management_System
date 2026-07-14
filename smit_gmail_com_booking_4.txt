@@ -1,0 +1,9 @@
+=== Flight Booking Receipt ===
+Booking ID: 4
+User: smit@gmail.com
+Flight: Emirates Boeing 777 Ahmedabad -> Mumbai
+Seat: a1
+Takeoff: 2025-08-26T14:00
+Amount: ₹3913.0
+Payment Method: upi
+===============================

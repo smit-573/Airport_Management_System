@@ -1,0 +1,14 @@
+
+=== Passenger Report Generated at 2025-08-20T22:12:42.595487900 ===
+
+User Email: smit@gmail.com
+Name: smit
+Phone: 1234567898
+Booking ID: 1
+Seat: a1
+Status: CANCELLED
+Flight: Singapore Airlines | Mumbai → Ahmedabad
+Takeoff: 2025-08-24 11:00:00.0
+Landing: 2025-08-24 13:00:00.0
+Price: ₹4538.0
+-------------------------------

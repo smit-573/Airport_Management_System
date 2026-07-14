@@ -1,0 +1,9 @@
+=== Flight Booking Receipt ===
+Booking ID: 5
+User: smit@gmail.com
+Flight: Emirates Boeing 375 Ahmedabad -> Dubai
+Seat: a1
+Takeoff: 2025-08-25T20:00
+Amount: ₹2960.0
+Payment Method: s
+===============================

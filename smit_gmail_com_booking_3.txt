@@ -1,0 +1,9 @@
+=== Flight Booking Receipt ===
+Booking ID: 3
+User: smit@gmail.com
+Flight: Indigo 765 Ahmedabad -> Dubai
+Seat: a1
+Takeoff: 2025-08-23T15:00
+Amount: ₹7114.0
+Payment Method: upi
+===============================

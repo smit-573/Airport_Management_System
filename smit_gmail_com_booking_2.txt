@@ -1,0 +1,9 @@
+=== Flight Booking Receipt ===
+Booking ID: 2
+User: smit@gmail.com
+Flight: Airbus Ahmedabad -> Mumbai
+Seat: d10
+Takeoff: 2025-08-23T06:00
+Amount: ₹6312.0
+Payment Method: Card
+===============================
